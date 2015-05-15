@@ -7,6 +7,7 @@ Do vậy, làm thế nào để khi khách hàng truy cập vào website của b
 Thiết kế web khách sạn
 
 
+[Thiết kế web khách sạn](http://onme.vn/thiet-ke-website-khach-san-tk269.html)
 [http://onme.vn/thiet-ke-website-khach-san-tk269.html](Thiết kế web khách sạn) với giao diện sang trọng, thể hiện theo màu sắc chủ đạo của chính phần nội thất của khách sạn, các module được tối ưu hóa cho thân thiện với người dùng và các công cụ tìm kiếm toàn cầu.       
  Một giao diện trực quan hoàn hảo về thẩm mỹ, thể hiện được đẳng cấp và vẻ đẹp của khách sạn.
  Mã nguồn của website thân thiện với các bộ máy tìm kiếm nổi tiếng như Google, Yahoo Search, Bing,..
